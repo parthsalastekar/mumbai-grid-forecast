@@ -1,0 +1,30 @@
+# Python & uv
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets (NEVER commit API keys or DB passwords)
+.env
+.env.*
+!.env.example
+
+# Data & ML Artifacts (too big for Git — regenerate via scripts)
+data/raw/
+data/processed/
+*.parquet
+*.csv
+*.pdf
+*.pt
+*.pth
+*.onnx
+*.ckpt
+
+# Frontend (Node modules are huge and rebuilt via package.json)
+frontend/node_modules/
+frontend/dist/
+
+# OS / Editor noise
+.DS_Store
+.vscode/
